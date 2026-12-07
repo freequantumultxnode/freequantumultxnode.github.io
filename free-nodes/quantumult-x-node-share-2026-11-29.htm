@@ -212,14 +212,9 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekobox 是否支持多客户端节点管理？</h5></div>
+    <div class="panel-heading"><h5>Mellow TUN 模式如何拦截全局流量？</h5></div>
     <div class="panel-body">
-        支持。Nekobox 与 Shadowsocks、Clash 等客户端独立运行，互不干扰。用户可通过策略组灵活管理节点，实现多客户端分流和网络优化。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 可以管理多少个节点？</h5></div>
-    <div class="panel-body">
-        Potatso Lite 可以管理数十个节点，适合轻量用户使用。虽然不支持批量自动更新，但可以手动添加和删除节点，结合策略组实现基本分流和管理功能。<hr />    </div>
+        TUN 模式会拦截系统 IP 层的所有流量，实现全局代理。相比 SOCKS5 只影响部分应用，TUN 可以覆盖游戏、视频和浏览器等所有流量，提高科学上网体验的全面性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>如何在 Sing-box 中设置多个 outbound 实现策略路由？</h5></div>
@@ -227,24 +222,24 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
         在 sing-box 的配置中定义多个 outbound 对象并为 routing 模块配置 rules，将不同目的地或应用流量指向对应 outbound，从而实现分流、负载均衡或故障转移等复杂路由策略。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekobox 是否支持多客户端节点管理？</h5></div>
+    <div class="panel-body">
+        支持。Nekobox 与 Shadowsocks、Clash 等客户端独立运行，互不干扰。用户可通过策略组灵活管理节点，实现多客户端分流和网络优化。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Nekobox 可以与其他代理客户端共存吗？</h5></div>
     <div class="panel-body">
         可以。Nekobox 与 Shadowsocks、Clash 等客户端互不干扰，可以同时运行。用户可通过策略组或分流规则选择使用节点，实现灵活的网络管理。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 的 PAC 模式适合什么场景？</h5></div>
-    <div class="panel-body">
-        PAC 模式通过 JavaScript 文件动态判断哪些流量走代理，哪些直连。适合访问国内外混合网站环境，用户无需手动切换节点即可根据规则自动分流。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Mellow TUN 模式如何拦截全局流量？</h5></div>
-    <div class="panel-body">
-        TUN 模式会拦截系统 IP 层的所有流量，实现全局代理。相比 SOCKS5 只影响部分应用，TUN 可以覆盖游戏、视频和浏览器等所有流量，提高科学上网体验的全面性。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Mihomo 节点分组如何自动切换最佳节点？</h5></div>
     <div class="panel-body">
         将节点按延迟、地区或用途分组，并启用策略组功能，系统会根据节点延迟和健康状态自动切换到最佳节点，保证网页、视频和游戏连接稳定流畅。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 的 PAC 模式适合什么场景？</h5></div>
+    <div class="panel-body">
+        PAC 模式通过 JavaScript 文件动态判断哪些流量走代理，哪些直连。适合访问国内外混合网站环境，用户无需手动切换节点即可根据规则自动分流。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Mellow TUN 模式对游戏流量有何作用？</h5></div>
@@ -255,6 +250,11 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     <div class="panel-heading"><h5>Matsuri 节点延迟排序如何优化网络流量？</h5></div>
     <div class="panel-body">
         Matsuri 会定期测速节点延迟，并结合策略组自动选择延迟最低节点。无需手动切换，确保网页、视频和游戏流量通过最优节点，提高访问速度和网络稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Potatso Lite 可以管理多少个节点？</h5></div>
+    <div class="panel-body">
+        Potatso Lite 可以管理数十个节点，适合轻量用户使用。虽然不支持批量自动更新，但可以手动添加和删除节点，结合策略组实现基本分流和管理功能。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Hiddify Next 如何设置用户带宽限制？</h5></div>
@@ -307,16 +307,16 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-27.htm" title="10月27日→19.5M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">10月27日→19.5M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-16-node-share.htm" title="11月16日→20.8M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月16日→20.8M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-10-25.htm" title="10月25日→21.5M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">10月25日→21.5M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-6-today-quantumult-x-node.htm" title="11月6日→21.8M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月6日→21.8M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/latest-quantumult-x-node-2026-10-17.htm" title="10月17日→22.1M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">10月17日→22.1M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-30-free-subscribe-node.htm" title="10月30日→20.7M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">10月30日→20.7M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-12-quantumult-x-github.htm" title="11月12日→22.3M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月12日→22.3M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-24-free-node-subscribe.htm" title="10月24日→19.9M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">10月24日→19.9M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-14-free-subscribe-node.htm" title="11月14日→19M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月14日→19M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-4-free-quantumult-x-node.htm" title="11月4日→19.1M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月4日→19.1M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/quantumult-x-node-share-2026-10-21.htm" title="10月21日→22.9M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">10月21日→22.9M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-12-3.htm" title="12月3日→18M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">12月3日→18M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-5.htm" title="11月5日→21M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月5日→21M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-16-node-share.htm" title="11月16日→20.8M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月16日→20.8M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/latest-quantumult-x-node-2026-11-25.htm" title="11月25日→22.3M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月25日→22.3M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/quantumult-x-node-share-2026-11-29.htm" title="11月29日→19.9M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月29日→19.9M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/latest-quantumult-x-node-2026-11-19.htm" title="11月19日→21M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月19日→21M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/quantumult-x-node-share-2026-11-27.htm" title="11月27日→19.6M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月27日→19.6M/S|2026年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/latest-quantumult-x-node-2026-11-7.htm" title="11月7日→22.8M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址">11月7日→22.8M/S|2025年最新免费节点Free QuantumultX Node(圈X)订阅链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -328,10 +328,10 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">7</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                     </ul>
     </div>
